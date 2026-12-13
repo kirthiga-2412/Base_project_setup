@@ -1,0 +1,16 @@
+extends:
+  - recommended
+
+rules:
+  # Every endpoint needs a unique, URL-safe operationId: the SDK method names come from it.
+  operation-operationId: error
+  operation-operationId-unique: error
+  operation-operationId-url-safe: error
+  no-unused-components: error
+
+  # The client's base URL is environment-based (VITE_API_BASE_URL), not taken from the spec.
+  no-empty-servers: off
+
+  # Not applicable to this API at present (tighten these when you add them).
+  info-license: off
+  security-defined: off

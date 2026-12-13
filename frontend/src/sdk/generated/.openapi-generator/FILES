@@ -1,0 +1,11 @@
+.gitignore
+.npmignore
+.openapi-generator-ignore
+api.ts
+base.ts
+common.ts
+configuration.ts
+docs/HealthApi.md
+docs/HealthResponse.md
+git_push.sh
+index.ts
